@@ -3,68 +3,182 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clínica  Felina</title>
+    <title>Clínica Felina</title>
+    <style>
+        /* Configurações Gerais */
+        body {
+            color: rgb(116, 5, 101);
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #121835;
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: #F7A8B8;
+        }
+
+        /* Menu de Navegação */
+        nav {
+            text-align: center;
+            margin-bottom: 40px;
+            background: #FFFFFF;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #55CDFC;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #55CDFC;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        footer {
+            align-self: center;
+            color: #55CDFC;
+            justify-self: center;
+            margin-top: 10px;
+        }
+
+        #serviços, #equipe {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        #serviços > section, #equipe > section {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            width: 280px; /* Tamanho fixo para padronizar os blocos */
+            text-align: center;
+        }
+
+        /* PADRONIZAÇÃO DE IMAGENS */
+        img {
+            width: 100%;        /* Ocupa a largura total do card */
+            height: 200px;      /* Altura fixa para alinhar tudo */
+            object-fit: cover;  /* Corta a imagem sem esticar */
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        /* Formulário */
+        #consulta {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 500px;
+            margin: 0 auto;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        #consulta label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        #consulta input, #consulta select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-sizing: border-box; /* Garante que o padding não aumente o tamanho */
+        }
+
+        #consulta input[type="submit"] {
+            background-color: #55CDFC;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+
+        #consulta input[type="submit"]:hover {
+            background-color: #F7A8B8;
+        }
+    </style>
 </head>
 <body>
+
     <h1>Clínica Felínea</h1>
-    <a href="#serviços">Serviços</a>
-    <a href="#equipe">Equipe Médica</a>
-    <a href="#consulta">Faça uma consulta</a>
+    
+    <nav>
+        <a href="#titulo-servicos">Serviços</a>
+        <a href="#titulo-equipe">Equipe Médica</a>
+        <a href="#titulo-consulta">Faça uma consulta</a>
+    </nav>
+
+    <h2 id="titulo-servicos">Serviços Prestados</h2>
     <section id="serviços">
-        <h2>
-            Serviços Prestados
-        </h2>
         <section>
-            <h3>
-                Atendimento médico
-            </h3>
-            <img src="caminho/para/imagem.jpg" alt="Gatinho médico realizando atendimento.">
+            <h3>Atendimento médico</h3>
+            <img src="https://i.imgur.com/MsR7paR.png" alt="Gatinho médico realizando atendimento.">
             <p>Aqui oferecemos atendimento médico humanizado e com atenção aos detalhes individuais de cada paciente.</p>
         </section>
         <section>
-            <h3>
-                Exames laboratoriais
-            </h3>
-            <img src="caminho/para/imagem.jpg" alt="Gatinho médico analisando resultado de exames laboratoriais.">
+            <h3>Exames laboratoriais</h3>
+            <img src="https://i.imgur.com/WulAWml.png" alt="Gatinho médico analisando resultado de exames laboratoriais.">
             <p>Em caso de necessidade, o paciente pode efetuar os exames e sair com os resultados ainda no mesmo dia.</p>
         </section>
     </section>
+
+    <h2 id="titulo-equipe">Equipe Médica</h2>
     <section id="equipe">
-        <h2>
-            Equipe Médica
-        </h2>
         <section>
             <img src="https://i.pinimg.com/736x/f9/c7/ec/f9c7ec9b7a083b4740906eb3e18aac12.jpg" alt="Foto do doutor Albertus Felícius"/>
             <strong>Dr. Albertus Felícius</strong>
         </section>
         <section>
-            <img src="https://m.media-amazon.com/images/I/61OdkP0x8ML._AC_UF1000,1000_QL80_.jpg" alt="Foto do doutor Albertus Felícius"/>
+            <img src="https://m.media-amazon.com/images/I/61OdkP0x8ML._AC_UF1000,1000_QL80_.jpg" alt="Foto da doutora Lina Felina"/>
             <strong>Dra. Lina Felina</strong>
         </section>
         <section>
-            <img src="https://pbs.twimg.com/media/E3HFS9mX0AI0sFm.jpg" alt="Foto do doutor Albertus Felícius"/>
+            <img src="https://pbs.twimg.com/media/E3HFS9mX0AI0sFm.jpg" alt="Foto da doutora Maricat da Silva"/>
             <strong>Dra. Maricat da Silva</strong>
         </section>
     </section>
+
+    <h2 id="titulo-consulta">Agende sua Consulta</h2>
     <section id="consulta">
         <form action="javascript:alert('Os gatinhos estão analisando o seu atendimento')">
             <label for="nome">Nome</label>
-            <input type="text" id="nome">
+            <input type="text" id="nome" placeholder="Seu nome completo">
+            
             <label for="email">E-mail</label>
-            <input type="text" id="email">
+            <input type="email" id="email" placeholder="seu@email.com">
+            
             <label for="cidade">Cidade</label>
             <input type="text" id="cidade">
+            
             <label for="estado">Estado</label>
             <select id="estado">
-                <option value="RG">
-                    Rio de Gateiro
-                </option>
-                <option value="DF">
-                    Distrito Felino
-                </option>
+                <option value="RG">Rio de Gateiro</option>
+                <option value="DF">Distrito Felino</option>
             </select>
+            
             <input type="submit" value="Enviar">
         </form>
     </section>
+
+    <footer>
+        Feito por Letícia Mayr. Powered by amor a gatinhos fofinhos. ©
+    </footer>
 </body>
 </html>
